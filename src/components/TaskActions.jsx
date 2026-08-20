@@ -16,9 +16,10 @@ const TaskActions = ({
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.3, delay: 0.3 }}
-      className="flex flex-wrap justify-between items-center gap-4 mb-6"
+      className="flex flex-col sm:flex-row justify-between items-center gap-4 mb-6 w-full"
     >
-      <div className="flex items-center gap-2">
+      {/* Left side actions (Buttons) */}
+      <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto justify-start">
         <Button onClick={onAddTask} className="gap-1">
           <Plus className="h-4 w-4" />
           Add Task
@@ -32,12 +33,14 @@ const TaskActions = ({
           Notifications
         </Button>
       </div>
-      <div className="relative w-full md:w-auto">
+
+      {/* Right side action (Search Input - Perfectly Balanced) */}
+      <div className="w-full sm:max-w-xs">
         <Input
           placeholder="Search tasks..."
           value={searchQuery}
           onChange={onSearchChange}
-          className="w-full md:w-64"
+          className="w-full"
         />
       </div>
     </motion.div>

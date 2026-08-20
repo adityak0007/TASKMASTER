@@ -103,11 +103,9 @@ function App() {
         )}
 
         <main id="main-content">
-          <TaskDashboard />
+        <TaskDashboard />
         </main>
-
         <Toaster />
-
         <footer className="py-6 border-t mt-12">
           <div className="container mx-auto text-center text-sm text-muted-foreground">
             <p>TaskMaster - Manage your tasks efficiently with notifications and reminders</p>
