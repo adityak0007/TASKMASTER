@@ -36,7 +36,7 @@ const TaskActions = ({
       </div>
 
       {/* Search Input Group (Sits right next to the notifications button now) */}
-      <div className="w-full sm:w-64">
+      <div className="w-full sm:w-90">
         <Input
           placeholder="Search tasks..."
           value={searchQuery}
