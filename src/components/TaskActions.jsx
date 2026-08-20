@@ -16,11 +16,11 @@ const TaskActions = ({
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.3, delay: 0.3 }}
-      // 💡 THE ULTIMATE GRID OVERRIDE (Forces absolute balance on widescreen desktops)
-      className="grid grid-cols-1 md:grid-cols-2 gap-4 items-center justify-between w-full mb-6"
+      // 💡 THE FIX: Changed to justify-start and gap-3/gap-4 to group them tightly together
+      className="flex flex-wrap justify-start items-center gap-3 sm:gap-4 mb-6 w-full"
     >
-      {/* Left side actions (Buttons Grid Block) */}
-      <div className="flex flex-wrap items-center gap-2 justify-start order-2 md:order-1">
+      {/* Action Buttons Group */}
+      <div className="flex items-center gap-2">
         <Button onClick={onAddTask} className="gap-1">
           <Plus className="h-4 w-4" />
           Add Task
@@ -35,16 +35,14 @@ const TaskActions = ({
         </Button>
       </div>
 
-      {/* Right side action (Search Input - Forced to Align Symmetrically) */}
-      <div className="w-full flex justify-between order-1 md:order-2">
-        <div className="w-full md:max-w-xs">
-          <Input
-            placeholder="Search tasks..."
-            value={searchQuery}
-            onChange={onSearchChange}
-            className="w-full"
-          />
-        </div>
+      {/* Search Input Group (Sits right next to the notifications button now) */}
+      <div className="w-full sm:w-64">
+        <Input
+          placeholder="Search tasks..."
+          value={searchQuery}
+          onChange={onSearchChange}
+          className="w-full"
+        />
       </div>
     </motion.div>
   );
