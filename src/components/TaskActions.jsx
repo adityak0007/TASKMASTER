@@ -36,7 +36,7 @@ const TaskActions = ({
       </div>
 
       {/* Right side action (Search Input - Forced to Align Symmetrically) */}
-      <div className="w-full flex justify-end order-1 md:order-2">
+      <div className="w-full flex justify-between order-1 md:order-2">
         <div className="w-full md:max-w-xs">
           <Input
             placeholder="Search tasks..."
